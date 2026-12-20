@@ -1,0 +1,113 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\usepackage[normalem]{ulem}
+\usepackage{multicol}
+
+\geometry{
+  top=2cm,
+  bottom=2cm,
+  left=2cm,
+  right=2cm,
+  marginparsep=4pt,
+  marginparwidth=1cm
+}
+
+\renewcommand{\headrulewidth}{0pt}
+\pagestyle{fancyplain}
+\fancyhf{}
+\lfoot{}
+\rfoot{}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\usepackage{xunicode}
+\defaultfontfeatures{Mapping=tex-text}
+
+\begin{document}
+
+\begin{center}
+\textbf{DSST389: Advanced Data Science --- Spring 2027}
+\end{center}
+
+\vspace{0.5cm}
+
+\textbf{Website}: \texttt{https://taylor-arnold.github.io/courses/dsst389-s27}
+
+\bigskip
+
+\textbf{Instructors:}
+This course is co-taught by Prof.~Taylor Arnold (\texttt{tarnold2@richmond.edu}) and Prof.~Sam Kellogg (\texttt{sam.kellogg@richmond.edu}). Both of us will be in class and either of us is happy to hear from you about anything to do with the course material, the labeling, or the project. Prof.~Arnold is the instructor of record, so please direct any questions about grades to him.
+
+\bigskip
+
+\textbf{Topics:}
+This course is about labeled data: how people create it, how to tell whether it is any good, and how models learn from it. Each week the class labels a new kind of data by hand and then uses those labels to train and test a model. The data includes news stories, photographs, sound, and frames from film and television. The labels start as simple categories and later become comparisons, spans of time, boxes, regions, and identities. Each new kind of label needs a new method. We also give every task to a large language model, so that we can compare its labels with ours. The course uses the data and graphics tools from DSST289.
+
+\bigskip
+
+\textbf{Format:}
+Each week of the course runs from Wednesday to the following Monday. Wednesdays are \textit{Annotate} days: we introduce a new labeling task, label a sample together, and agree on the rules. You then label a larger set on your own over the weekend. Mondays are \textit{Analyze} days, when we work through a notebook that uses the labels the class produced. The last two meetings are \textit{Talks} days, when groups present their projects. The course website lists the type of every meeting. Please bring a computer to each one. There are no exams and there is no final exam.
+
+\bigskip
+
+\textbf{Software:}
+We will be programming in the open-source Python programming language. Classwork can be run through Google's Colab environment in a web browser using a University email login. Each student will also have a personal shared Box folder, which is used to submit project work. Labeling is done in a web browser on a course server that we provide; you will not need to install anything.
+
+\bigskip
+
+\textbf{Label Sets:}
+There are eleven label sets, listed in the Due column on the course website. Each is due at 5pm on the Sunday before the Analyze day. The deadline is firm, because we build Monday's class from the labels that are in at that time. Please label on your own and do not discuss individual items with classmates. We measure how well the class agrees, which only works if everyone labels independently. A label set counts as complete when you have labeled every item assigned to you by the deadline and have labeled them with care. We check for care using a few items in each set that have clear answers.
+
+\bigskip
+
+\textbf{Final Project:}
+You will work in a group of two or three. We will assign each group one of the eleven labeling tasks from the semester. The group writes a formal datasheet for the dataset the class created, in the style of Gebru et al., ``Datasheets for Datasets'' (\texttt{https://arxiv.org/abs/1803.09010}). The datasheet comes with a brief analysis that covers how well the class agreed, how the models and the language model performed, what kinds of errors they made, and what you would change in the labeling rules. Each group also receives the class's reflections on its task, with names removed, as material for the datasheet. A draft will be due before the presentations, and we will tell you what, if anything, it still needs. Groups present on April 19 or April 21, and the final datasheet is due on April 21. The full project standard is posted on the course website.
+
+\bigskip
+
+\textbf{Attendance and Reflections:}
+Attendance is required on Annotate, Analyze, and Talks days. We record it through a short written reflection that you complete on a class form. On Analyze days the form comes at the start of class and asks about the labeling you did over the weekend, for example which item was hardest to label and why. On Annotate days it comes at the end of class and asks about the task we have just introduced, such as how well you expect a model to do on it. \textit{Do not fill out the form if you are not present.}
+
+\medskip
+
+A reflection meets the standard if it is a few sentences long, is in your own words, and refers to something specific, such as a particular item, disagreement, or result. Reflections are not graded, and you receive credit for the meeting unless we tell you otherwise. The first time a reflection falls short, we will send you a comment and you keep the credit. After that, a reflection that falls short counts as a missed meeting.
+
+\medskip
+
+You may miss up to three required meetings without explanation, of which no more than two may fall before spring break. This covers routine illness and other unavoidable circumstances. If you need to miss more, contact us as soon as you can so that we can make arrangements.
+
+\bigskip
+
+\textbf{Artificial Intelligence:}
+You may use generative AI tools (ChatGPT, Claude, Copilot, and so on) for your project work, as long as you document that you used them. Documentation means a short note attached to the work saying which tool you used and what you used it for. This does not extend to labeling. \textit{Every label you submit must be assigned by you, by hand.} Each week we compare the class's labels with a language model's, and that comparison is meaningless if a model produced the class's labels too. You must also be able to explain any part of your project when we ask about it. You are responsible for anything you submit under your name, including text or code that a model wrote for you.
+
+\bigskip
+
+\textbf{Getting Help:}
+We will usually have time in class to answer questions about the course
+material. If questions arise outside of class, please feel free to send
+these by email to either of us. We are happy to schedule office hours for any extended questions or personal concerns. Because we know everyone has a busy schedule, we offer office hours primarily by appointment.
+
+\bigskip
+
+\textbf{Final Grades:}
+This course has no points. Your grade depends on three standards.
+
+\medskip
+
+\begin{tabular}{ll}
+Label Sets & Complete at least ten of the eleven label sets \\
+Attendance & Miss no more than two required meetings before spring break and three overall \\
+Final Project & Submit a datasheet and give a presentation that meet the project standard \\
+\end{tabular}
+
+\medskip
+
+Attending a meeting means being present and completing that day's reflection. Everyone who meets all three standards earns an A. A student who misses one standard earns a C, and a student who misses more than one earns an F. When a standard is missed narrowly, for example nine label sets completed instead of ten, we may assign a grade in between. We will let you know early if you are at risk of missing a standard, so that there is time to do something about it.
+
+\end{document}

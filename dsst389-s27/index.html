@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+
+<html lang="en">
+ <head>
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>DSST389: Advanced Data Science</title>
+
+  <meta name="description" content="title">
+  <meta name="author" content="Taylor Arnold">
+  <meta charset="UTF-8"> 
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/site.css">
+ </head>
+
+ <body>
+  <div class="container">
+    <h1>DSST389: Advanced Data Science</h1>
+    <p style="padding: 0 1em 1em 1em; font-size: 0.9em">
+      <span style="padding-right: 0.5em">
+        <b>
+          <a href="extra/dsst389-syllabus.pdf" target="_blank" rel="noopener noreferrer">[syllabus]</a>
+        </b>
+      </span>
+    </p>
+    <p>Below are the dates of each class meeting for the Spring 2027 semester. Each week runs from Wednesday to the following Monday. Annotate days introduce a topic and a labeling task, which we start together in class. Analyze days work through a notebook on the labels the class produced. The Due column lists the label sets, which are due at 5pm on the Sunday before the Analyze day. Attendance is required on Annotate, Analyze, and Talks days; the Studio day is an open working session.</p>
+
+    <table border="1">
+      <tr>
+        <th>Date</th>
+        <th>Type</th>
+        <th>Topic</th>
+        <th>Due</th>
+        <th>Notebook</th>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-01-11</b>
+        </td>
+        <td colspan="4" class="td-grey">
+          [No Class]
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-01-13</b>
+        </td>
+        <td colspan="4" class="td-grey">
+          [No Class]
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-01-18</b>
+        </td>
+        <td colspan="4" class="td-grey">
+          [No Class: MLK Day]
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-01-20</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          Happy Moments
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-01-25</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Annotator Agreement
+        </td>
+        <td>
+          <b>L1</b>
+        </td>
+        <td>
+          <b>NB1</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-01-27</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          News or Opinion
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-02-01</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          KNN
+        </td>
+        <td>
+          <b>L2</b>
+        </td>
+        <td>
+          <b>NB2</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-02-03</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          Political Lean
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-02-08</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Penalized Regression
+        </td>
+        <td>
+          <b>L3</b>
+        </td>
+        <td>
+          <b>NB3</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-02-10</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          Issue Stance
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-02-15</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Embeddings
+        </td>
+        <td>
+          <b>L4</b>
+        </td>
+        <td>
+          <b>NB4</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-02-17</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          Scene Locations
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-02-22</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Zero-Shot Classification
+        </td>
+        <td>
+          <b>L5</b>
+        </td>
+        <td>
+          <b>NB5</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-02-24</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          Photo Comparisons
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-01</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Ranking and Regression
+        </td>
+        <td>
+          <b>L6</b>
+        </td>
+        <td>
+          <b>NB6</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-03</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          Audience Laughter
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-08</b>
+        </td>
+        <td colspan="4" class="td-grey">
+          [No Class: Spring Break]
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-10</b>
+        </td>
+        <td colspan="4" class="td-grey">
+          [No Class: Spring Break]
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-15</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Audio Segmentation
+        </td>
+        <td>
+          <b>L7</b>
+        </td>
+        <td>
+          <b>NB7</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-17</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          People Boxes
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-22</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Object Detection
+        </td>
+        <td>
+          <b>L8</b>
+        </td>
+        <td>
+          <b>NB8</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-24</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          Face Boxes
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-29</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Fine-Tuning
+        </td>
+        <td>
+          <b>L9</b>
+        </td>
+        <td>
+          <b>NB9</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-03-31</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          Image Regions
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-04-05</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Image Segmentation
+        </td>
+        <td>
+          <b>L10</b>
+        </td>
+        <td>
+          <b>NB10</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-04-07</b>
+        </td>
+        <td class="td-blue">
+          Annotate
+        </td>
+        <td>
+          Character Faces
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-04-12</b>
+        </td>
+        <td class="td-red">
+          Analyze
+        </td>
+        <td>
+          Few-Shot Learning
+        </td>
+        <td>
+          <b>L11</b>
+        </td>
+        <td>
+          <b>NB11</b>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-04-14</b>
+        </td>
+        <td>
+          Studio
+        </td>
+        <td>
+          Project Work Session
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-04-19</b>
+        </td>
+        <td class="td-green">
+          Talks
+        </td>
+        <td>
+          Project Presentations
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <b>2027-04-21</b>
+        </td>
+        <td class="td-green">
+          Talks
+        </td>
+        <td>
+          Project Presentations
+        </td>
+        <td>
+          &mdash;
+        </td>
+        <td>
+          &mdash;
+        </td>
+      </tr>
+    </table>
+
+    <div style="height:200px"></div>
+  </div>
+
+  <script src="js/site.js"></script>
+ </body>
+</html>
